@@ -14,7 +14,7 @@ def introduce_member():
         },
     ]
 
-    print("=== AIChE Cairo University Chapter ===")
+    print("=== AIChE Cairo University Chapter - Team Profile ===")
     for m in members:
         print(f"Name: {m['name']}")
         print(f"Department: {m['department']}")
