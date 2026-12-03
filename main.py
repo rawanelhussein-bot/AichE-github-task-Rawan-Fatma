@@ -1,5 +1,5 @@
 def show_welcome():
-    print("welcome to the AichE GitHub")
+    print("welcome to the AichE GitHub Task")
     print ("Thank you for visiting our profile")
 def introduce_member():
     members = [
