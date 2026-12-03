@@ -22,4 +22,6 @@ def introduce_member():
         print(f"Technical Interest: {m['interest']}")
         print("---")
 
+        print(f"Total members: {len(members)}")
+
 introduce_member()
