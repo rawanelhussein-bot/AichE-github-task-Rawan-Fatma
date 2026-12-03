@@ -1,9 +1,5 @@
-# AichE-github-task-Rawan-Fatma
+# AIChE GitHub Task
 
-```python
-name = "Rawan Elhussein"
-    department = "Chemical Engineering Department"
-    university = "Cairo University"
-    interest = "Artificial Intelligence"
-    ```
-
+## Team Members
+- Rawan Elhussein - Chemical Engineering Department
+- Fatma Abdelraouf - Computer Science
