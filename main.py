@@ -1,5 +1,5 @@
 def show_welcome():
-    print("welcome to the AichE GitHub")
+    print("Hello from the AIChE Cairo University Chapter!")
     print ("Thank you for visiting our profile")
 def introduce_member():
     members = [
