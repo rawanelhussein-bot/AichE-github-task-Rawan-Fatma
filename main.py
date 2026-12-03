@@ -1,6 +1,11 @@
 def show_welcome():
-    print("Hello from the AIChE Cairo University Chapter - Fatma here!")
-    print ("Thank you for visiting our profile")
+ print("Hello from the AIChE Cairo University Chapter - Fatma here!")
+ print("Thank you for visiting our profile.")
+
+
+
+
+ 
 def introduce_member():
     members = [
         {
