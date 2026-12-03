@@ -1,3 +1,6 @@
+def show_welcome():
+    print("welcome to the AichE GitHub")
+    print ("Thank you for visiting our profile")
 def introduce_member():
     members = [
         {
@@ -25,3 +28,4 @@ def introduce_member():
         print(f"Total members: {len(members)}")
 
 introduce_member()
+show_welcome()
